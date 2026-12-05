@@ -1,6 +1,6 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **Name:** | S.FAYAS GANI| **Reg. No.:** | |
+| **Name:** | S.FAYAS GANI| **Reg. No.:** |26013026 |
 |---|---|---|---|
 | **Date:** | 05-12-26| **Batch / Section:** |26ODJ084 |
 

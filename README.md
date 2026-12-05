@@ -105,7 +105,7 @@ xsw2<img width="875" height="356" alt="Screenshot 2026-12-05 182051" src="https:
 | 5 |16.0 |5.18 |
 | 6 |17.0 |5.19 |
 
-### B. Load regulation (Vin = 12 V, constant; VNL = 0 V)
+### B. Load regulation (Vin = 12 V, constant; VNL = 5.21 V)
 
 | S. No. | Load resistance RL (Ω) | Output voltage Vo (V) |
 |:---:|:---:|:---:|

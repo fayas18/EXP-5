@@ -1,4 +1,4 @@
-<img width="1600" height="727" alt="zener line graph" src="https://github.com/user-attachments/assets/42317c74-b34e-4710-b873-8b0c992a9e69" /># EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
+# EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
 | **Name:** | S.FAYAS GANI| **Reg. No.:** | |
 |---|---|---|---|
